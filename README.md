@@ -52,7 +52,7 @@ A comprehensive Energy Consumption Trend chart visually plotted the time-series 
 
 The results confirm that the global energy mix remains overwhelmingly dominated by two traditional fossil fuels, though their recent performance has been volatile.
 
-1. Coal and Gas are the foundation of global energy. In 2023, they collectively accounted for 58.1% of the total energy mix (Coal: 35.9%, Gas: 22.2%). Coal remains the single largest source, with a total consumption of 10,431.70 TWh in 2023, and surprisingly, the demand for coal as an energy source continues to peak, and despite the transition plans, Coal consumption in 2023 was still 80.1% above its Year 2000 level, illustrating how much energy demand has outpaced decarbonization efforts over the past two decades.
+1. Coal and Gas are the foundation of global energy. In 2023, they collectively accounted for 58.1% of the total energy mix (Coal: 35.9%, Gas: 22.2%). Coal remains the single largest source, with a total consumption of 10,431.70 TWh in 2023, and surprisingly, the demand for coal as an energy source continues to peak, and despite the transition plans, Coal consumption in 2023 was still 80.1% above its Year 2000 level, and dropping just about 2% below its global energy share in the year 2000, illustrating how much energy demand has outpaced decarbonization efforts over the past two decades.
 
 
 Figure 1: Consumption (TWh) trend for coal
